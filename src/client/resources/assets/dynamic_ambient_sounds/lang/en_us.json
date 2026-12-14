@@ -1,0 +1,6 @@
+{
+	"key.category.dynamic_ambient_sounds": "Dynamic Ambient Sounds",
+	"key.dynamic_ambient_sounds.echolocation": "Emit Echolocation Ping",
+	"key.dynamic_ambient_sounds.toggle_hud": "Toggle Acoustic Radar HUD",
+	"key.dynamic_ambient_sounds.quick_mute": "Quick Mute Ambient Layers"
+}

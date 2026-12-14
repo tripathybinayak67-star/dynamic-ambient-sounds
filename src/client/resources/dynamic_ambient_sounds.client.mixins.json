@@ -1,0 +1,12 @@
+{
+	"required": true,
+	"package": "io.github.das.ambient.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"LibraryMixin",
+		"ChannelMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
